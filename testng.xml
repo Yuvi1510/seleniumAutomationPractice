@@ -1,0 +1,7 @@
+<suite name="TestSuite">
+    <test name="LoginTests">
+        <classes>
+            <class name="tests.LoginPageTest"/>
+        </classes>
+    </test>
+</suite>
